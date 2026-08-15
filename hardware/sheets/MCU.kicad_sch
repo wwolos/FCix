@@ -2702,6 +2702,16 @@
 	)
 	(wire
 		(pts
+			(xy 76.2 64.77) (xy 83.82 64.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e778590-83a2-4807-b547-964c9de376ad")
+	)
+	(wire
+		(pts
 			(xy 104.14 140.97) (xy 106.68 140.97)
 		)
 		(stroke
@@ -2862,7 +2872,7 @@
 	)
 	(wire
 		(pts
-			(xy 77.47 52.07) (xy 83.82 52.07)
+			(xy 78.74 52.07) (xy 83.82 52.07)
 		)
 		(stroke
 			(width 0)
@@ -2959,6 +2969,16 @@
 			(type default)
 		)
 		(uuid "b9d4a555-c169-4715-b7f8-474e7d621de3")
+	)
+	(wire
+		(pts
+			(xy 77.47 62.23) (xy 83.82 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bcec6671-6bbb-425f-bc36-c9f00169e644")
 	)
 	(wire
 		(pts
@@ -3110,6 +3130,16 @@
 		)
 		(uuid "6163c6a8-1694-4a6d-af0d-6c8ac2c76994")
 	)
+	(label "OSC_OUT"
+		(at 76.2 64.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "72d73d71-cfd3-4dcd-bb1f-6c41ff1fdc76")
+	)
 	(label "BOOT0"
 		(at 77.47 57.15 0)
 		(effects
@@ -3131,7 +3161,7 @@
 		(uuid "87e347de-5059-4147-985a-0d779d5b5e94")
 	)
 	(label "NRST"
-		(at 77.47 52.07 0)
+		(at 78.74 52.07 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3149,6 +3179,16 @@
 			(justify right bottom)
 		)
 		(uuid "bf3a20a0-3b33-460a-b019-7e97039cb521")
+	)
+	(label "OSC_IN"
+		(at 77.47 62.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c70ab061-c674-4c3a-aa90-21a695bfc7f6")
 	)
 	(rule_area
 		(exclude_from_sim no)
@@ -4142,7 +4182,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100R"
+		(property "Value" "10K"
 			(at 166.37 83.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4573,7 +4613,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100R"
+		(property "Value" "10K"
 			(at 177.8 83.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
