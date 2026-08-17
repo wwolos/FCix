@@ -3190,6 +3190,61 @@
 		)
 		(uuid "c70ab061-c674-4c3a-aa90-21a695bfc7f6")
 	)
+	(hierarchical_label "SPI1_NSS"
+		(shape input)
+		(at 124.46 62.23 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "32b1102e-c784-4bd8-a62f-98d142ed0f2b")
+	)
+	(hierarchical_label "SPI1_EXTI"
+		(shape input)
+		(at 124.46 59.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "42937b6a-a458-4398-a6a9-3d9e44b159a8")
+	)
+	(hierarchical_label "SPI1_SCK"
+		(shape input)
+		(at 124.46 64.77 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "acdee12d-40fb-4e38-b01a-0735eee697bd")
+	)
+	(hierarchical_label "SPI1_MISO"
+		(shape input)
+		(at 124.46 67.31 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "ae781611-9c05-4888-b363-e431de2f5687")
+	)
+	(hierarchical_label "SPI1_MOSI"
+		(shape input)
+		(at 124.46 69.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e203d991-d917-49b1-8370-86a90dc8e8eb")
+	)
 	(rule_area
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -5012,6 +5067,7 @@
 		)
 		(pin "5"
 			(uuid "f3e32be2-b56e-4c1c-8e97-6b2fd5b2e500")
+			(alternate "RCC_OSC_IN")
 		)
 		(pin "19"
 			(uuid "ac9a9760-f79b-4e23-88a7-515eb9ce9e0a")
@@ -5027,6 +5083,7 @@
 		)
 		(pin "6"
 			(uuid "5d322076-53f0-440c-bfef-dd3831016c67")
+			(alternate "RCC_OSC_OUT")
 		)
 		(pin "7"
 			(uuid "2acb282e-7a74-4b8b-a50b-aae03193da9f")
@@ -5246,7 +5303,7 @@
 			)
 		)
 		(pin "1"
-			(uuid "b503f7d7-3c68-44e6-aa3a-c68e89043b49")
+			(uuid "b503f7d7-3c68-44e6-aa3a-c68e89043b4a")
 		)
 		(instances
 			(project "fcix"

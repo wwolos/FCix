@@ -416,7 +416,7 @@
         "uuid": "584fa17a-781f-4de0-a939-e51d3eb4dfd2"
       }
     ],
-    "used_designators": "R1-3,SW1,C1-12,Y1,#PWR1-17,U1",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [
@@ -427,6 +427,10 @@
     [
       "5e36c78b-5969-48f2-992b-8f6ba527b119",
       "MCU"
+    ],
+    [
+      "13198910-bb2b-4f61-b6b1-839efb337d45",
+      "IMU"
     ]
   ],
   "text_variables": {},

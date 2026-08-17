@@ -11,8 +11,154 @@
 		(company "WW Robotics")
 	)
 	(lib_symbols)
+	(wire
+		(pts
+			(xy 82.55 39.37) (xy 107.95 39.37)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2b09ceb2-a5e5-4c70-9f2f-716f7e4ea0c9")
+	)
+	(wire
+		(pts
+			(xy 82.55 34.29) (xy 107.95 34.29)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a17251f5-bc66-4f59-bc03-2c2efd54dc2b")
+	)
+	(wire
+		(pts
+			(xy 82.55 44.45) (xy 107.95 44.45)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bcbdaecd-8d37-4efc-a232-123a951fee91")
+	)
+	(wire
+		(pts
+			(xy 82.55 36.83) (xy 107.95 36.83)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c2a8727c-4aaf-4148-a34e-a3f1942b9a3c")
+	)
+	(wire
+		(pts
+			(xy 82.55 41.91) (xy 107.95 41.91)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d6d54a2b-976b-450b-9b3c-a1ded6b8697e")
+	)
 	(sheet
-		(at 146.05 50.8)
+		(at 107.95 33.02)
+		(size 17.78 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "13198910-bb2b-4f61-b6b1-839efb337d45")
+		(property "Sheetname" "IMU"
+			(at 107.95 32.3084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sheets/imu.kicad_sch"
+			(at 107.95 46.3046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "CS" input
+			(at 107.95 34.29 180)
+			(uuid "13b289e1-ed9a-4c5f-a2e0-5a98e1820190")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "INT" input
+			(at 107.95 36.83 180)
+			(uuid "12e85eaf-7a85-4d73-94af-dd56664879d5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCLK" input
+			(at 107.95 39.37 180)
+			(uuid "c857ab7a-e6a6-4616-a75a-60f2c82b73ca")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SDI" input
+			(at 107.95 41.91 180)
+			(uuid "66582f5d-a017-4045-88f8-70969806b3ba")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SDO" input
+			(at 107.95 44.45 180)
+			(uuid "fa3474c7-667c-48f0-b06e-da54ca92cea6")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "fcix"
+				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 64.77 33.02)
 		(size 17.78 13.97)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -28,7 +174,7 @@
 		)
 		(uuid "5e36c78b-5969-48f2-992b-8f6ba527b119")
 		(property "Sheetname" "MCU"
-			(at 146.05 50.0884 0)
+			(at 64.77 32.3084 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -39,7 +185,7 @@
 			)
 		)
 		(property "Sheetfile" "sheets/MCU.kicad_sch"
-			(at 146.05 65.3546 0)
+			(at 64.77 47.5746 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -47,6 +193,56 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(pin "SPI1_MISO" input
+			(at 82.55 44.45 0)
+			(uuid "199b5b9e-0685-4a01-a923-cee2c504a5bb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI1_MOSI" input
+			(at 82.55 41.91 0)
+			(uuid "568984d5-b3fd-4d83-b70d-347f30deb09a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI1_SCK" input
+			(at 82.55 39.37 0)
+			(uuid "3a78cb53-0146-447b-9847-bf7df6092ea5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI1_EXTI" input
+			(at 82.55 36.83 0)
+			(uuid "25057fc9-9c76-4a13-af1d-3ccbc760549f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI1_NSS" input
+			(at 82.55 34.29 0)
+			(uuid "bdcaad80-a3b5-4223-b8a5-b5651e675fca")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
 			)
 		)
 		(instances
