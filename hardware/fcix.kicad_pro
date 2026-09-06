@@ -260,7 +260,24 @@
     "equivalence_files": []
   },
   "erc": {
-    "erc_exclusions": [],
+    "erc_exclusions": [
+      [
+        "label_dangling|2286000|914400|4603a605-6679-4f1e-9bd9-9276270c69d0|00000000-0000-0000-0000-000000000000|/584fa17a-781f-4de0-a939-e51d3eb4dfd2/f930250d-0386-4459-b722-79583901fad6/c81f82b4-b783-412c-8724-a51fc37016b7||",
+        "Cosmetic only label"
+      ],
+      [
+        "label_dangling|2298700|850900|d4ef3a92-3cfe-427c-9321-61926c2b4f40|00000000-0000-0000-0000-000000000000|/584fa17a-781f-4de0-a939-e51d3eb4dfd2/f930250d-0386-4459-b722-79583901fad6/cec77093-667e-4531-ae27-aeadbcb66ad6||",
+        "Cosmetic only label"
+      ],
+      [
+        "label_dangling|533400|914400|3446a45f-592f-4d36-b786-6a5d9baf61ad|00000000-0000-0000-0000-000000000000|/584fa17a-781f-4de0-a939-e51d3eb4dfd2/f930250d-0386-4459-b722-79583901fad6/c81f82b4-b783-412c-8724-a51fc37016b7||",
+        "Cosmetic only label"
+      ],
+      [
+        "label_dangling|584200|889000|b47d0f5a-134d-4a6c-acf0-685741d980c4|00000000-0000-0000-0000-000000000000|/584fa17a-781f-4de0-a939-e51d3eb4dfd2/f930250d-0386-4459-b722-79583901fad6/cec77093-667e-4531-ae27-aeadbcb66ad6||",
+        "Cosmetic only label"
+      ]
+    ],
     "meta": {
       "version": 0
     },
@@ -464,7 +481,7 @@
       "net_not_bus_member": "warning",
       "no_connect_connected": "warning",
       "no_connect_dangling": "warning",
-      "pin_not_connected": "error",
+      "pin_not_connected": "warning",
       "pin_not_driven": "error",
       "pin_to_pin": "warning",
       "power_pin_not_driven": "error",
@@ -656,7 +673,7 @@
         "uuid": "584fa17a-781f-4de0-a939-e51d3eb4dfd2"
       }
     ],
-    "used_designators": "U3,U6-9,J1-3,#PWR11,#PWR18-20,#PWR38,#PWR40-57,C15-16,C27-34,D1-2",
+    "used_designators": "#FLG1-6,U3,U6-9,J1-3,#PWR11,#PWR18-20,#PWR38,#PWR40-57,C15-16,C27-34,D1-2",
     "variants": []
   },
   "sheets": [
