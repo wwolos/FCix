@@ -2597,12 +2597,6 @@
 		(uuid "4d32dc71-4a89-4be6-a6ae-454f0cc4b73f")
 	)
 	(junction
-		(at 99.06 44.45)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "5a284ff2-3e12-45d9-b1e9-182fe80aefde")
-	)
-	(junction
 		(at 106.68 140.97)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -3190,6 +3184,30 @@
 		)
 		(uuid "c70ab061-c674-4c3a-aa90-21a695bfc7f6")
 	)
+	(global_label "3V3_MCU"
+		(shape input)
+		(at 99.06 44.45 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fae2aa05-4e5a-4cfa-8a02-c5a7f8542619")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 99.06 32.9377 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
 	(hierarchical_label "SPI1_NSS"
 		(shape input)
 		(at 124.46 62.23 0)
@@ -3271,7 +3289,7 @@
 		(dnp no)
 		(polyline
 			(pts
-				(xy 52.07 36.195) (xy 143.51 36.195) (xy 143.51 154.305) (xy 52.07 154.305)
+				(xy 52.07 30.48) (xy 143.51 30.48) (xy 143.51 154.305) (xy 52.07 154.305)
 			)
 			(stroke
 				(width 0)
@@ -4308,7 +4326,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "67daa167-80fc-40f8-a84a-a5dcde187b91")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR018"
 			(at 180.34 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -4368,7 +4386,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/5e36c78b-5969-48f2-992b-8f6ba527b119"
-					(reference "#PWR?")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -5623,84 +5641,6 @@
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/5e36c78b-5969-48f2-992b-8f6ba527b119"
 					(reference "#PWR012")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 99.06 44.45 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "f2c8e10c-24e6-46f4-8cc0-a6536c71de57")
-		(property "Reference" "#PWR01"
-			(at 99.06 48.26 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 99.06 39.37 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 99.06 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 99.06 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 99.06 44.45 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "25af8c59-6fc1-4123-b5dc-94931425ac05")
-		)
-		(instances
-			(project "fcix"
-				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/5e36c78b-5969-48f2-992b-8f6ba527b119"
-					(reference "#PWR01")
 					(unit 1)
 				)
 			)
