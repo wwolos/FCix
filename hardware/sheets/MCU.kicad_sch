@@ -4308,7 +4308,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "67daa167-80fc-40f8-a84a-a5dcde187b91")
-		(property "Reference" "#PWR?"
+		(property "Reference" "#PWR018"
 			(at 180.34 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -4368,7 +4368,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/5e36c78b-5969-48f2-992b-8f6ba527b119"
-					(reference "#PWR?")
+					(reference "#PWR018")
 					(unit 1)
 				)
 			)
