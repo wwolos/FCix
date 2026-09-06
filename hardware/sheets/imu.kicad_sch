@@ -1060,13 +1060,23 @@
 		(at 144.78 78.74)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "de8f221a-40f1-45f4-afdc-752c9a597efc")
+		(uuid "b9c70ae5-9c7f-450d-aa6e-a42220a2ffd3")
 	)
 	(junction
 		(at 132.08 100.33)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e82ac87b-c9db-42e2-8143-cf9bd2dd1af0")
+	)
+	(wire
+		(pts
+			(xy 144.78 76.2) (xy 144.78 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "05b7e5b3-ef79-4fef-8b30-54249f37326d")
 	)
 	(wire
 		(pts
@@ -1130,26 +1140,6 @@
 	)
 	(wire
 		(pts
-			(xy 144.78 78.74) (xy 146.05 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b73aca13-3aba-4691-8320-c57d6fe6533e")
-	)
-	(wire
-		(pts
-			(xy 144.78 66.04) (xy 144.78 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bc776fec-34ec-44b6-867a-d92f80e72afd")
-	)
-	(wire
-		(pts
 			(xy 143.51 87.63) (xy 143.51 91.44)
 		)
 		(stroke
@@ -1168,15 +1158,39 @@
 		)
 		(uuid "d92022fe-7b0e-41f7-bc1c-061e4fc39534")
 	)
-	(label "3V3_LDO"
-		(at 144.78 66.04 270)
+	(wire
+		(pts
+			(xy 144.78 78.74) (xy 146.05 78.74)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e2931b67-b002-4446-ba68-fe6d3ba8d391")
+	)
+	(global_label "3V3_IMU"
+		(shape input)
+		(at 144.78 76.2 90)
+		(fields_autoplaced yes)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify right bottom)
+			(justify left)
 		)
-		(uuid "4d4f242a-ea45-48bc-97de-425b73a1f035")
+		(uuid "58708bb5-ff33-41fd-9d31-03fee97a91f9")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 144.78 65.3529 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
 	)
 	(hierarchical_label "SDI"
 		(shape input)
