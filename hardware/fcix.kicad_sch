@@ -587,55 +587,101 @@
 		)
 		(uuid "54592c36-028c-430d-ac32-245d1b342bbe")
 	)
-	(wire
-		(pts
-			(xy 82.55 39.37) (xy 107.95 39.37)
+	(global_label "MOTOR_2"
+		(shape input)
+		(at 166.37 38.1 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
 		)
-		(stroke
-			(width 0)
-			(type default)
+		(uuid "049de903-990d-4a87-8f60-704b21ffecad")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 154.8577 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
 		)
-		(uuid "2b09ceb2-a5e5-4c70-9f2f-716f7e4ea0c9")
 	)
-	(wire
-		(pts
-			(xy 82.55 34.29) (xy 107.95 34.29)
+	(global_label "MOTOR_1"
+		(shape input)
+		(at 166.37 35.56 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
 		)
-		(stroke
-			(width 0)
-			(type default)
+		(uuid "2d7fc5f1-5a39-4262-acfc-4a7a10ce309e")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 154.8577 35.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
 		)
-		(uuid "a17251f5-bc66-4f59-bc03-2c2efd54dc2b")
 	)
-	(wire
-		(pts
-			(xy 82.55 44.45) (xy 107.95 44.45)
+	(global_label "MOTOR_3"
+		(shape input)
+		(at 166.37 40.64 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
 		)
-		(stroke
-			(width 0)
-			(type default)
+		(uuid "d8073cd8-b88c-42c9-8f06-bfe2a359ae1b")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 154.8577 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
 		)
-		(uuid "bcbdaecd-8d37-4efc-a232-123a951fee91")
 	)
-	(wire
-		(pts
-			(xy 82.55 36.83) (xy 107.95 36.83)
+	(global_label "MOTOR_4"
+		(shape input)
+		(at 166.37 43.18 180)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
 		)
-		(stroke
-			(width 0)
-			(type default)
+		(uuid "e602e2be-9949-4015-9a18-b995d1182056")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 154.8577 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
 		)
-		(uuid "c2a8727c-4aaf-4148-a34e-a3f1942b9a3c")
-	)
-	(wire
-		(pts
-			(xy 82.55 41.91) (xy 107.95 41.91)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d6d54a2b-976b-450b-9b3c-a1ded6b8697e")
 	)
 	(symbol
 		(lib_id "power:GND")
