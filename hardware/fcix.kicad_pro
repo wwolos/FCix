@@ -543,6 +543,7 @@
       "netlist": "",
       "plot": "",
       "specctra_dsn": "",
+      "step": "",
       "vrml": ""
     },
     "page_layout_descr_file": ""
@@ -673,7 +674,7 @@
         "uuid": "584fa17a-781f-4de0-a939-e51d3eb4dfd2"
       }
     ],
-    "used_designators": "",
+    "used_designators": "R8-9,C15-16,C33-37,#PWR57-60",
     "variants": []
   },
   "sheets": [
@@ -700,6 +701,10 @@
     [
       "c81f82b4-b783-412c-8724-a51fc37016b7",
       "12V BUCK"
+    ],
+    [
+      "bfd08d33-9a01-427e-8e58-00af152562f7",
+      "OSD"
     ],
     [
       "fbd845cb-ea30-4dce-8575-d4f774d7079c",
