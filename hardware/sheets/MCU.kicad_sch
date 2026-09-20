@@ -3208,6 +3208,17 @@
 			)
 		)
 	)
+	(hierarchical_label "SPI2_NSS"
+		(shape input)
+		(at 124.46 125.73 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "24bf58cb-8999-42b7-a0cb-3b03951c8b9e")
+	)
 	(hierarchical_label "SPI1_NSS"
 		(shape input)
 		(at 124.46 62.23 0)
@@ -3229,6 +3240,17 @@
 			(justify left)
 		)
 		(uuid "42937b6a-a458-4398-a6a9-3d9e44b159a8")
+	)
+	(hierarchical_label "SPI2_MISO"
+		(shape input)
+		(at 83.82 80.01 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "9ab8c8f1-1129-4e87-8dde-f8c88bdc0089")
 	)
 	(hierarchical_label "SPI1_SCK"
 		(shape input)
@@ -3262,6 +3284,28 @@
 			(justify left)
 		)
 		(uuid "e203d991-d917-49b1-8370-86a90dc8e8eb")
+	)
+	(hierarchical_label "SPI2_MOSI"
+		(shape input)
+		(at 83.82 82.55 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f67a4812-a67e-4019-891e-e7bf4f42d02c")
+	)
+	(hierarchical_label "SPI2_SCK"
+		(shape input)
+		(at 124.46 120.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fc87094a-759c-47dd-82c8-c52dc24dc937")
 	)
 	(rule_area
 		(exclude_from_sim no)
