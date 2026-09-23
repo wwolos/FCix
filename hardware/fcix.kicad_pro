@@ -674,7 +674,7 @@
         "uuid": "584fa17a-781f-4de0-a939-e51d3eb4dfd2"
       }
     ],
-    "used_designators": "SW1,U9-12,R3,R8-21,Card1,C15-16,C27-28,C33-43,#PWR13,#PWR20,#PWR46-50,#PWR52,#PWR57-76,#PWR78-86,J4-8",
+    "used_designators": "#FLG8,SW1,U6,U9-12,R3,R8-21,Card1,C15-16,C27-29,C33-43,#PWR13,#PWR20,#PWR42-44,#PWR46-50,#PWR52-54,#PWR57-103,J1-13",
     "variants": []
   },
   "sheets": [
@@ -711,7 +711,7 @@
       "3V3 LDO"
     ],
     [
-      "68486ba2-d259-4f46-8c7d-609d1c91564d",
+      "8ed57928-705e-417b-853b-1f83f215f35a",
       "IMU LDO"
     ],
     [
@@ -720,11 +720,35 @@
     ],
     [
       "39745b69-57de-45b8-a487-15227ee4936b",
-      "Connectors and TVS"
+      "8-pin connector"
     ],
     [
       "37af6a10-90ed-4eca-8527-5990da909d27",
       "SD CARD"
+    ],
+    [
+      "a24bd23b-a458-4e7d-b6d7-ff20a02db863",
+      "USB"
+    ],
+    [
+      "b0f4adc1-b329-4d7f-80d0-71210a3fab32",
+      "GPS pads"
+    ],
+    [
+      "43d38e59-9e30-47df-a96a-7f261d0f60b6",
+      "VTX pads"
+    ],
+    [
+      "937c89e5-1283-4459-b4e3-23f97aac3522",
+      "RX pads"
+    ],
+    [
+      "609c3e36-e5a1-433c-925d-5139b8ec92b3",
+      "Camera pads"
+    ],
+    [
+      "66f86e13-f8fb-424e-9145-24fa79e9a2e5",
+      "User pads"
     ]
   ],
   "text_variables": {},

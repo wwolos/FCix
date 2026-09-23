@@ -1575,10 +1575,10 @@
 			)
 		)
 		(pin "1"
-			(uuid "392f9453-0045-4d2f-afa8-77f83c10803f")
+			(uuid "392f9453-0045-4d2f-afa8-77f83c108040")
 		)
 		(pin "2"
-			(uuid "5aaed3c2-01dd-4d71-8e66-1293b3865591")
+			(uuid "5aaed3c2-01dd-4d71-8e66-1293b3865592")
 		)
 		(instances
 			(project "fcix"

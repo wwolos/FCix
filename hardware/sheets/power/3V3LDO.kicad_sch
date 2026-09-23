@@ -912,10 +912,6 @@
 		)
 		(instances
 			(project "fcix"
-				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/f930250d-0386-4459-b722-79583901fad6/68486ba2-d259-4f46-8c7d-609d1c91564d"
-					(reference "C42")
-					(unit 1)
-				)
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/f930250d-0386-4459-b722-79583901fad6/c6b22d83-efcf-47a8-8f5c-3d1842651404"
 					(reference "C43")
 					(unit 1)
@@ -999,10 +995,6 @@
 		)
 		(instances
 			(project "fcix"
-				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/f930250d-0386-4459-b722-79583901fad6/68486ba2-d259-4f46-8c7d-609d1c91564d"
-					(reference "#PWR082")
-					(unit 1)
-				)
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/f930250d-0386-4459-b722-79583901fad6/c6b22d83-efcf-47a8-8f5c-3d1842651404"
 					(reference "#PWR083")
 					(unit 1)
@@ -1085,10 +1077,6 @@
 		)
 		(instances
 			(project "fcix"
-				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/f930250d-0386-4459-b722-79583901fad6/68486ba2-d259-4f46-8c7d-609d1c91564d"
-					(reference "#PWR085")
-					(unit 1)
-				)
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/f930250d-0386-4459-b722-79583901fad6/c6b22d83-efcf-47a8-8f5c-3d1842651404"
 					(reference "#PWR086")
 					(unit 1)
@@ -1175,10 +1163,6 @@
 		)
 		(instances
 			(project "fcix"
-				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/f930250d-0386-4459-b722-79583901fad6/68486ba2-d259-4f46-8c7d-609d1c91564d"
-					(reference "C39")
-					(unit 1)
-				)
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/f930250d-0386-4459-b722-79583901fad6/c6b22d83-efcf-47a8-8f5c-3d1842651404"
 					(reference "C40")
 					(unit 1)
@@ -1305,10 +1289,6 @@
 		)
 		(instances
 			(project "fcix"
-				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/f930250d-0386-4459-b722-79583901fad6/68486ba2-d259-4f46-8c7d-609d1c91564d"
-					(reference "U11")
-					(unit 1)
-				)
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/f930250d-0386-4459-b722-79583901fad6/c6b22d83-efcf-47a8-8f5c-3d1842651404"
 					(reference "U12")
 					(unit 1)
@@ -1391,10 +1371,6 @@
 		)
 		(instances
 			(project "fcix"
-				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/f930250d-0386-4459-b722-79583901fad6/68486ba2-d259-4f46-8c7d-609d1c91564d"
-					(reference "#FLG08")
-					(unit 1)
-				)
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/f930250d-0386-4459-b722-79583901fad6/c6b22d83-efcf-47a8-8f5c-3d1842651404"
 					(reference "#FLG09")
 					(unit 1)
@@ -1477,10 +1453,6 @@
 		)
 		(instances
 			(project "fcix"
-				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/f930250d-0386-4459-b722-79583901fad6/68486ba2-d259-4f46-8c7d-609d1c91564d"
-					(reference "#PWR079")
-					(unit 1)
-				)
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/f930250d-0386-4459-b722-79583901fad6/c6b22d83-efcf-47a8-8f5c-3d1842651404"
 					(reference "#PWR080")
 					(unit 1)

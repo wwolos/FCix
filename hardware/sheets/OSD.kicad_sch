@@ -1618,7 +1618,7 @@
 	)
 	(wire
 		(pts
-			(xy 245.11 82.55) (xy 260.35 82.55)
+			(xy 245.11 82.55) (xy 254 82.55)
 		)
 		(stroke
 			(width 0)
@@ -1816,16 +1816,6 @@
 		)
 		(uuid "fe7bf993-62bd-4913-b7a8-214c897417da")
 	)
-	(label "VIDEO_OUT"
-		(at 260.35 82.55 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "228da498-ea6c-420c-9032-9662899ae6da")
-	)
 	(label "CLKIN"
 		(at 134.62 130.81 0)
 		(effects
@@ -1845,16 +1835,6 @@
 			(justify left bottom)
 		)
 		(uuid "51f9b8cf-cac1-4eda-a4a8-603f1ea55e49")
-	)
-	(label "VIDEO_IN"
-		(at 41.91 104.14 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "5dbc9bcc-47d7-4a6e-8848-ec539c83be39")
 	)
 	(label "VOUT"
 		(at 166.37 77.47 180)
@@ -2078,6 +2058,17 @@
 		)
 		(uuid "b977f90d-786d-4dea-afbb-a6d4006c04d9")
 	)
+	(hierarchical_label "CAM"
+		(shape input)
+		(at 41.91 104.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d4338d2c-5f29-446b-83fd-10bd53f977bb")
+	)
 	(hierarchical_label "CS"
 		(shape input)
 		(at 129.54 90.17 180)
@@ -2099,6 +2090,17 @@
 			(justify right)
 		)
 		(uuid "e649c143-03cd-409d-81bc-eb3cd9651422")
+	)
+	(hierarchical_label "VTX"
+		(shape output)
+		(at 254 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fcbc440d-cbac-4e99-9f07-ae0748dadf7d")
 	)
 	(rule_area
 		(exclude_from_sim no)
