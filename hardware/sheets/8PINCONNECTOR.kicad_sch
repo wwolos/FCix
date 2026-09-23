@@ -683,7 +683,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8ecd898f-741f-4f3f-ae7e-2345568f8ed8")
-		(property "Reference" "#PWR023"
+		(property "Reference" "#PWR063"
 			(at 138.43 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -744,7 +744,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/39745b69-57de-45b8-a487-15227ee4936b"
-					(reference "#PWR023")
+					(reference "#PWR063")
 					(unit 1)
 				)
 			)
@@ -761,7 +761,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "93691d52-2a49-4867-808f-7fe40aad8223")
-		(property "Reference" "#PWR05"
+		(property "Reference" "#PWR060"
 			(at 124.46 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -822,7 +822,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/39745b69-57de-45b8-a487-15227ee4936b"
-					(reference "#PWR05")
+					(reference "#PWR060")
 					(unit 1)
 				)
 			)
@@ -840,7 +840,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b5eb6554-d91d-4b1f-8716-1c8a08b9e028")
-		(property "Reference" "#PWR022"
+		(property "Reference" "#PWR062"
 			(at 135.89 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -901,7 +901,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/39745b69-57de-45b8-a487-15227ee4936b"
-					(reference "#PWR022")
+					(reference "#PWR062")
 					(unit 1)
 				)
 			)
@@ -918,7 +918,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "f91bfb91-764e-4146-9219-544aff120d35")
-		(property "Reference" "#PWR021"
+		(property "Reference" "#PWR061"
 			(at 165.1 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -979,7 +979,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/39745b69-57de-45b8-a487-15227ee4936b"
-					(reference "#PWR021")
+					(reference "#PWR061")
 					(unit 1)
 				)
 			)

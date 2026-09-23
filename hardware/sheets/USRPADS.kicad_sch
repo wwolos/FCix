@@ -1845,7 +1845,7 @@
 	)
 	(hierarchical_label "PINIO1"
 		(shape output)
-		(at 173.99 48.26 180)
+		(at 182.88 63.5 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1856,7 +1856,7 @@
 	)
 	(hierarchical_label "I2C2_SCL"
 		(shape output)
-		(at 124.46 80.01 180)
+		(at 133.35 95.25 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1867,7 +1867,7 @@
 	)
 	(hierarchical_label "PINO3"
 		(shape output)
-		(at 173.99 53.34 180)
+		(at 182.88 68.58 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1878,7 +1878,7 @@
 	)
 	(hierarchical_label "USART1_RX"
 		(shape output)
-		(at 124.46 52.07 180)
+		(at 133.35 67.31 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1889,7 +1889,7 @@
 	)
 	(hierarchical_label "LED_STRIP"
 		(shape output)
-		(at 173.99 93.98 180)
+		(at 182.88 109.22 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1900,7 +1900,7 @@
 	)
 	(hierarchical_label "USART3_RX"
 		(shape output)
-		(at 124.46 66.04 180)
+		(at 133.35 81.28 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1911,7 +1911,7 @@
 	)
 	(hierarchical_label "SERVO2"
 		(shape output)
-		(at 173.99 83.82 180)
+		(at 182.88 99.06 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1922,7 +1922,7 @@
 	)
 	(hierarchical_label "USART3_TX"
 		(shape output)
-		(at 124.46 68.58 180)
+		(at 133.35 83.82 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1933,7 +1933,7 @@
 	)
 	(hierarchical_label "PINO2"
 		(shape output)
-		(at 173.99 50.8 180)
+		(at 182.88 66.04 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1944,7 +1944,7 @@
 	)
 	(hierarchical_label "PINIO4"
 		(shape output)
-		(at 173.99 55.88 180)
+		(at 182.88 71.12 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1955,7 +1955,7 @@
 	)
 	(hierarchical_label "SERVO1"
 		(shape output)
-		(at 173.99 73.66 180)
+		(at 182.88 88.9 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1966,7 +1966,7 @@
 	)
 	(hierarchical_label "BUZZER"
 		(shape output)
-		(at 124.46 91.44 180)
+		(at 133.35 106.68 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1977,7 +1977,7 @@
 	)
 	(hierarchical_label "USART1_TX"
 		(shape output)
-		(at 124.46 54.61 180)
+		(at 133.35 69.85 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1988,7 +1988,7 @@
 	)
 	(hierarchical_label "I2C2_SDA"
 		(shape output)
-		(at 124.46 82.55 180)
+		(at 133.35 97.79 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1999,7 +1999,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 124.46 57.15 90)
+		(at 133.35 72.39 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2009,8 +2009,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "11c67ce0-a11b-4d98-a159-829602bfb995")
-		(property "Reference" "#PWR082"
-			(at 128.27 57.15 0)
+		(property "Reference" "#PWR087"
+			(at 137.16 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2021,7 +2021,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 120.65 57.1499 90)
+			(at 129.54 72.3899 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2032,7 +2032,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 124.46 57.15 0)
+			(at 133.35 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2043,7 +2043,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 124.46 57.15 0)
+			(at 133.35 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2054,7 +2054,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 124.46 57.15 0)
+			(at 133.35 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2070,7 +2070,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/66f86e13-f8fb-424e-9145-24fa79e9a2e5"
-					(reference "#PWR082")
+					(reference "#PWR087")
 					(unit 1)
 				)
 			)
@@ -2078,7 +2078,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 173.99 88.9 270)
+		(at 182.88 104.14 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2088,8 +2088,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1731e013-f2ff-4f64-a435-6bb0e976e328")
-		(property "Reference" "#PWR098"
-			(at 167.64 88.9 0)
+		(property "Reference" "#PWR0102"
+			(at 176.53 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2100,7 +2100,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 170.18 88.8999 90)
+			(at 179.07 104.1399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2111,7 +2111,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 173.99 88.9 0)
+			(at 182.88 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2122,7 +2122,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 173.99 88.9 0)
+			(at 182.88 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2133,7 +2133,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 173.99 88.9 0)
+			(at 182.88 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2149,7 +2149,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/66f86e13-f8fb-424e-9145-24fa79e9a2e5"
-					(reference "#PWR098")
+					(reference "#PWR0102")
 					(unit 1)
 				)
 			)
@@ -2157,7 +2157,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x04_Pin")
-		(at 129.54 57.15 180)
+		(at 138.43 72.39 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2167,8 +2167,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1f03cfad-fb63-4037-8c86-3541de021eea")
-		(property "Reference" "J7"
-			(at 130.81 54.6099 0)
+		(property "Reference" "J6"
+			(at 139.7 69.8499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2179,7 +2179,7 @@
 			)
 		)
 		(property "Value" "USART1+POWER"
-			(at 130.81 57.1499 0)
+			(at 139.7 72.3899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2189,8 +2189,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:QFN-20-1EP_5x5mm_P0.65mm_EP3.35x3.35mm"
-			(at 129.54 57.15 0)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
+			(at 138.43 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2201,7 +2201,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 57.15 0)
+			(at 138.43 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2212,7 +2212,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated"
-			(at 129.54 57.15 0)
+			(at 138.43 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2237,7 +2237,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/66f86e13-f8fb-424e-9145-24fa79e9a2e5"
-					(reference "J7")
+					(reference "J6")
 					(unit 1)
 				)
 			)
@@ -2245,7 +2245,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 173.99 58.42 90)
+		(at 182.88 73.66 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2255,8 +2255,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "29cc09c4-e39c-400c-9dc9-064253daf80d")
-		(property "Reference" "#PWR090"
-			(at 177.8 58.42 0)
+		(property "Reference" "#PWR088"
+			(at 186.69 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2267,7 +2267,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 170.18 58.4199 90)
+			(at 179.07 73.6599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2278,7 +2278,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 173.99 58.42 0)
+			(at 182.88 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2289,7 +2289,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 173.99 58.42 0)
+			(at 182.88 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2300,7 +2300,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 173.99 58.42 0)
+			(at 182.88 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2316,7 +2316,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/66f86e13-f8fb-424e-9145-24fa79e9a2e5"
-					(reference "#PWR090")
+					(reference "#PWR088")
 					(unit 1)
 				)
 			)
@@ -2324,7 +2324,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 173.99 63.5 90)
+		(at 182.88 78.74 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2334,8 +2334,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3de46572-0d47-4b72-b5b6-c0b50e4fd9d5")
-		(property "Reference" "#PWR092"
-			(at 177.8 63.5 0)
+		(property "Reference" "#PWR091"
+			(at 186.69 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2346,7 +2346,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 170.18 63.4999 90)
+			(at 179.07 78.7399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2357,7 +2357,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 173.99 63.5 0)
+			(at 182.88 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2368,7 +2368,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 173.99 63.5 0)
+			(at 182.88 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2379,7 +2379,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 173.99 63.5 0)
+			(at 182.88 78.74 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2395,7 +2395,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/66f86e13-f8fb-424e-9145-24fa79e9a2e5"
-					(reference "#PWR092")
+					(reference "#PWR091")
 					(unit 1)
 				)
 			)
@@ -2403,7 +2403,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 124.46 59.69 270)
+		(at 133.35 74.93 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2413,8 +2413,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "545e1f87-db15-4c04-8b9d-4c4f81cb4ebb")
-		(property "Reference" "#PWR085"
-			(at 118.11 59.69 0)
+		(property "Reference" "#PWR089"
+			(at 127 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2425,7 +2425,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 120.65 59.6899 90)
+			(at 129.54 74.9299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2436,7 +2436,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 124.46 59.69 0)
+			(at 133.35 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2447,7 +2447,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 124.46 59.69 0)
+			(at 133.35 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2458,7 +2458,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 124.46 59.69 0)
+			(at 133.35 74.93 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2474,7 +2474,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/66f86e13-f8fb-424e-9145-24fa79e9a2e5"
-					(reference "#PWR085")
+					(reference "#PWR089")
 					(unit 1)
 				)
 			)
@@ -2482,7 +2482,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x03_Pin")
-		(at 179.07 86.36 180)
+		(at 187.96 101.6 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2493,7 +2493,7 @@
 		(fields_autoplaced yes)
 		(uuid "577dba8b-edcc-4d37-a4ce-41074ed8a0d5")
 		(property "Reference" "J11"
-			(at 180.34 85.0899 0)
+			(at 189.23 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2504,7 +2504,7 @@
 			)
 		)
 		(property "Value" "SERVO2"
-			(at 180.34 87.6299 0)
+			(at 189.23 102.8699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2514,8 +2514,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:QFN-20-1EP_5x5mm_P0.65mm_EP3.35x3.35mm"
-			(at 179.07 86.36 0)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
+			(at 187.96 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2526,7 +2526,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 179.07 86.36 0)
+			(at 187.96 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2537,7 +2537,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 179.07 86.36 0)
+			(at 187.96 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2567,7 +2567,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 124.46 93.98 270)
+		(at 133.35 109.22 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2577,8 +2577,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5ddbe96b-5e93-426f-a7e1-12bc10c4d1f8")
-		(property "Reference" "#PWR099"
-			(at 118.11 93.98 0)
+		(property "Reference" "#PWR0103"
+			(at 127 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2589,7 +2589,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 120.65 93.9799 90)
+			(at 129.54 109.2199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2600,7 +2600,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 124.46 93.98 0)
+			(at 133.35 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2611,7 +2611,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 124.46 93.98 0)
+			(at 133.35 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2622,7 +2622,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 124.46 93.98 0)
+			(at 133.35 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2638,7 +2638,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/66f86e13-f8fb-424e-9145-24fa79e9a2e5"
-					(reference "#PWR099")
+					(reference "#PWR0103")
 					(unit 1)
 				)
 			)
@@ -2646,7 +2646,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 124.46 76.2 270)
+		(at 133.35 91.44 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2656,8 +2656,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "5eea7840-2bba-4992-913d-f5446b1ebf26")
-		(property "Reference" "#PWR087"
-			(at 118.11 76.2 0)
+		(property "Reference" "#PWR096"
+			(at 127 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2668,7 +2668,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 120.65 76.1999 90)
+			(at 129.54 91.4399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2679,7 +2679,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 124.46 76.2 0)
+			(at 133.35 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2690,7 +2690,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 124.46 76.2 0)
+			(at 133.35 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2701,7 +2701,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 124.46 76.2 0)
+			(at 133.35 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2717,7 +2717,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/66f86e13-f8fb-424e-9145-24fa79e9a2e5"
-					(reference "#PWR087")
+					(reference "#PWR096")
 					(unit 1)
 				)
 			)
@@ -2725,7 +2725,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x09_Pin")
-		(at 179.07 58.42 180)
+		(at 187.96 73.66 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2735,8 +2735,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "63f0fd14-e493-4d49-a694-3f8024e225b1")
-		(property "Reference" "J3"
-			(at 180.34 57.1499 0)
+		(property "Reference" "J7"
+			(at 189.23 72.3899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2747,7 +2747,7 @@
 			)
 		)
 		(property "Value" "PINIO+POWER"
-			(at 180.34 59.6899 0)
+			(at 189.23 74.9299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2757,8 +2757,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:QFN-20-1EP_5x5mm_P0.65mm_EP3.35x3.35mm"
-			(at 179.07 58.42 0)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
+			(at 187.96 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2769,7 +2769,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 179.07 58.42 0)
+			(at 187.96 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2780,7 +2780,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x09, script generated"
-			(at 179.07 58.42 0)
+			(at 187.96 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2820,7 +2820,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/66f86e13-f8fb-424e-9145-24fa79e9a2e5"
-					(reference "J3")
+					(reference "J7")
 					(unit 1)
 				)
 			)
@@ -2828,7 +2828,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 124.46 71.12 90)
+		(at 133.35 86.36 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2838,8 +2838,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "657d0f3d-ffc6-48e5-a46b-bbb93d2ad9c2")
-		(property "Reference" "#PWR088"
-			(at 128.27 71.12 0)
+		(property "Reference" "#PWR094"
+			(at 137.16 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2850,7 +2850,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 120.65 71.1199 90)
+			(at 129.54 86.3599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2861,7 +2861,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 124.46 71.12 0)
+			(at 133.35 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2872,7 +2872,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 124.46 71.12 0)
+			(at 133.35 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2883,7 +2883,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 124.46 71.12 0)
+			(at 133.35 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2899,7 +2899,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/66f86e13-f8fb-424e-9145-24fa79e9a2e5"
-					(reference "#PWR088")
+					(reference "#PWR094")
 					(unit 1)
 				)
 			)
@@ -2907,7 +2907,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 173.99 66.04 270)
+		(at 182.88 81.28 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2917,8 +2917,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "66405df3-10d4-45c5-a8ef-66ec37cd4cb4")
-		(property "Reference" "#PWR093"
-			(at 167.64 66.04 0)
+		(property "Reference" "#PWR092"
+			(at 176.53 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2929,7 +2929,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 170.18 66.0399 90)
+			(at 179.07 81.2799 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2940,7 +2940,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 173.99 66.04 0)
+			(at 182.88 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2951,7 +2951,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 173.99 66.04 0)
+			(at 182.88 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2962,7 +2962,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 173.99 66.04 0)
+			(at 182.88 81.28 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2978,7 +2978,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/66f86e13-f8fb-424e-9145-24fa79e9a2e5"
-					(reference "#PWR093")
+					(reference "#PWR092")
 					(unit 1)
 				)
 			)
@@ -2986,7 +2986,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 173.99 96.52 90)
+		(at 182.88 111.76 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2996,8 +2996,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7147030e-652a-4a21-b99c-024a5e8995e9")
-		(property "Reference" "#PWR0100"
-			(at 177.8 96.52 0)
+		(property "Reference" "#PWR0104"
+			(at 186.69 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3008,7 +3008,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 170.18 96.5199 90)
+			(at 179.07 111.7599 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3019,7 +3019,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 173.99 96.52 0)
+			(at 182.88 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3030,7 +3030,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 173.99 96.52 0)
+			(at 182.88 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3041,7 +3041,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 173.99 96.52 0)
+			(at 182.88 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3057,7 +3057,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/66f86e13-f8fb-424e-9145-24fa79e9a2e5"
-					(reference "#PWR0100")
+					(reference "#PWR0104")
 					(unit 1)
 				)
 			)
@@ -3065,7 +3065,7 @@
 	)
 	(symbol
 		(lib_id "power:+12V")
-		(at 124.46 73.66 90)
+		(at 133.35 88.9 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3075,8 +3075,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "71b4ef6f-b9f6-42db-a603-a4b6103b1cca")
-		(property "Reference" "#PWR089"
-			(at 128.27 73.66 0)
+		(property "Reference" "#PWR095"
+			(at 137.16 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3087,7 +3087,7 @@
 			)
 		)
 		(property "Value" "+12V"
-			(at 120.65 73.6599 90)
+			(at 129.54 88.8999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3098,7 +3098,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 124.46 73.66 0)
+			(at 133.35 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3109,7 +3109,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 124.46 73.66 0)
+			(at 133.35 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3120,7 +3120,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 124.46 73.66 0)
+			(at 133.35 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3136,7 +3136,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/66f86e13-f8fb-424e-9145-24fa79e9a2e5"
-					(reference "#PWR089")
+					(reference "#PWR095")
 					(unit 1)
 				)
 			)
@@ -3144,7 +3144,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 124.46 85.09 90)
+		(at 133.35 100.33 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3154,8 +3154,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "8b507617-9280-4eae-b4ee-cb579a25d389")
-		(property "Reference" "#PWR0102"
-			(at 128.27 85.09 0)
+		(property "Reference" "#PWR099"
+			(at 137.16 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3166,7 +3166,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 120.65 85.0899 90)
+			(at 129.54 100.3299 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3177,7 +3177,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 124.46 85.09 0)
+			(at 133.35 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3188,7 +3188,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 124.46 85.09 0)
+			(at 133.35 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3199,7 +3199,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 124.46 85.09 0)
+			(at 133.35 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3215,7 +3215,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/66f86e13-f8fb-424e-9145-24fa79e9a2e5"
-					(reference "#PWR0102")
+					(reference "#PWR099")
 					(unit 1)
 				)
 			)
@@ -3223,7 +3223,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x03_Pin")
-		(at 179.07 96.52 180)
+		(at 187.96 111.76 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3233,8 +3233,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "98417014-1e1e-489f-b471-83cf712fdd92")
-		(property "Reference" "J9"
-			(at 180.34 95.2499 0)
+		(property "Reference" "J13"
+			(at 189.23 110.4899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3245,7 +3245,7 @@
 			)
 		)
 		(property "Value" "LED_STRIP"
-			(at 180.34 97.7899 0)
+			(at 189.23 113.0299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3255,8 +3255,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:QFN-20-1EP_5x5mm_P0.65mm_EP3.35x3.35mm"
-			(at 179.07 96.52 0)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
+			(at 187.96 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3267,7 +3267,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 179.07 96.52 0)
+			(at 187.96 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3278,7 +3278,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 179.07 96.52 0)
+			(at 187.96 111.76 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3300,7 +3300,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/66f86e13-f8fb-424e-9145-24fa79e9a2e5"
-					(reference "J9")
+					(reference "J13")
 					(unit 1)
 				)
 			)
@@ -3308,7 +3308,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x02_Pin")
-		(at 129.54 93.98 180)
+		(at 138.43 109.22 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3318,8 +3318,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "987ecb4b-87ba-4534-94a3-44bdda856db4")
-		(property "Reference" "J13"
-			(at 130.81 91.4399 0)
+		(property "Reference" "J12"
+			(at 139.7 106.6799 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3330,7 +3330,7 @@
 			)
 		)
 		(property "Value" "BUZZER"
-			(at 130.81 93.9799 0)
+			(at 139.7 109.2199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3340,8 +3340,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:QFN-20-1EP_5x5mm_P0.65mm_EP3.35x3.35mm"
-			(at 129.54 93.98 0)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
+			(at 138.43 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3352,7 +3352,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 93.98 0)
+			(at 138.43 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3363,7 +3363,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated"
-			(at 129.54 93.98 0)
+			(at 138.43 109.22 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3382,7 +3382,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/66f86e13-f8fb-424e-9145-24fa79e9a2e5"
-					(reference "J13")
+					(reference "J12")
 					(unit 1)
 				)
 			)
@@ -3390,7 +3390,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x05_Pin")
-		(at 129.54 71.12 180)
+		(at 138.43 86.36 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3400,8 +3400,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "990dd56f-efa6-48a5-bd3d-9152548f680c")
-		(property "Reference" "J12"
-			(at 130.81 69.8499 0)
+		(property "Reference" "J8"
+			(at 139.7 85.0899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3412,7 +3412,7 @@
 			)
 		)
 		(property "Value" "USART3+POWER"
-			(at 130.81 72.3899 0)
+			(at 139.7 87.6299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3422,8 +3422,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:QFN-20-1EP_5x5mm_P0.65mm_EP3.35x3.35mm"
-			(at 129.54 71.12 0)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
+			(at 138.43 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3434,7 +3434,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 71.12 0)
+			(at 138.43 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3445,7 +3445,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x05, script generated"
-			(at 129.54 71.12 0)
+			(at 138.43 86.36 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3473,7 +3473,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/66f86e13-f8fb-424e-9145-24fa79e9a2e5"
-					(reference "J12")
+					(reference "J8")
 					(unit 1)
 				)
 			)
@@ -3481,7 +3481,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x03_Pin")
-		(at 179.07 76.2 180)
+		(at 187.96 91.44 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3491,8 +3491,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9a9ca7b0-158e-4b3b-9d47-2809316643d6")
-		(property "Reference" "J10"
-			(at 180.34 74.9299 0)
+		(property "Reference" "J9"
+			(at 189.23 90.1699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3503,7 +3503,7 @@
 			)
 		)
 		(property "Value" "SERVO1"
-			(at 180.34 77.4699 0)
+			(at 189.23 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3513,8 +3513,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:QFN-20-1EP_5x5mm_P0.65mm_EP3.35x3.35mm"
-			(at 179.07 76.2 0)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
+			(at 187.96 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3525,7 +3525,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 179.07 76.2 0)
+			(at 187.96 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3536,7 +3536,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x03, script generated"
-			(at 179.07 76.2 0)
+			(at 187.96 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3558,7 +3558,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/66f86e13-f8fb-424e-9145-24fa79e9a2e5"
-					(reference "J10")
+					(reference "J9")
 					(unit 1)
 				)
 			)
@@ -3566,7 +3566,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 173.99 86.36 90)
+		(at 182.88 101.6 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3576,8 +3576,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a0b05085-8222-4de8-b33e-947f292eeaa5")
-		(property "Reference" "#PWR097"
-			(at 177.8 86.36 0)
+		(property "Reference" "#PWR0100"
+			(at 186.69 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3588,7 +3588,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 170.18 86.3599 90)
+			(at 179.07 101.5999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3599,7 +3599,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 173.99 86.36 0)
+			(at 182.88 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3610,7 +3610,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 173.99 86.36 0)
+			(at 182.88 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3621,7 +3621,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 173.99 86.36 0)
+			(at 182.88 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3637,7 +3637,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/66f86e13-f8fb-424e-9145-24fa79e9a2e5"
-					(reference "#PWR097")
+					(reference "#PWR0100")
 					(unit 1)
 				)
 			)
@@ -3645,7 +3645,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Conn_01x04_Pin")
-		(at 129.54 85.09 180)
+		(at 138.43 100.33 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3655,8 +3655,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b96944ca-a2d7-4685-a176-7980e40a0ea1")
-		(property "Reference" "J8"
-			(at 130.81 82.5499 0)
+		(property "Reference" "J10"
+			(at 139.7 97.7899 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3667,7 +3667,7 @@
 			)
 		)
 		(property "Value" "I2C2+POWER"
-			(at 130.81 85.0899 0)
+			(at 139.7 100.3299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3677,8 +3677,8 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:QFN-20-1EP_5x5mm_P0.65mm_EP3.35x3.35mm"
-			(at 129.54 85.09 0)
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
+			(at 138.43 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3689,7 +3689,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 85.09 0)
+			(at 138.43 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3700,7 +3700,7 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x04, script generated"
-			(at 129.54 85.09 0)
+			(at 138.43 100.33 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3725,7 +3725,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/66f86e13-f8fb-424e-9145-24fa79e9a2e5"
-					(reference "J8")
+					(reference "J10")
 					(unit 1)
 				)
 			)
@@ -3733,7 +3733,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 124.46 87.63 270)
+		(at 133.35 102.87 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3743,8 +3743,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bfc2b6b3-3841-4941-856e-7a8a6effa1ee")
-		(property "Reference" "#PWR0103"
-			(at 118.11 87.63 0)
+		(property "Reference" "#PWR0101"
+			(at 127 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3755,7 +3755,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 120.65 87.6299 90)
+			(at 129.54 102.8699 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3766,7 +3766,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 124.46 87.63 0)
+			(at 133.35 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3777,7 +3777,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 124.46 87.63 0)
+			(at 133.35 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3788,7 +3788,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 124.46 87.63 0)
+			(at 133.35 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3804,7 +3804,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/66f86e13-f8fb-424e-9145-24fa79e9a2e5"
-					(reference "#PWR0103")
+					(reference "#PWR0101")
 					(unit 1)
 				)
 			)
@@ -3812,7 +3812,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 173.99 68.58 270)
+		(at 182.88 83.82 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3822,8 +3822,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ca4afc4c-6c29-477a-8b74-3be9c2d91062")
-		(property "Reference" "#PWR094"
-			(at 167.64 68.58 0)
+		(property "Reference" "#PWR093"
+			(at 176.53 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3834,7 +3834,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 170.18 68.5799 90)
+			(at 179.07 83.8199 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3845,7 +3845,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 173.99 68.58 0)
+			(at 182.88 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3856,7 +3856,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 173.99 68.58 0)
+			(at 182.88 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3867,7 +3867,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 173.99 68.58 0)
+			(at 182.88 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3883,7 +3883,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/66f86e13-f8fb-424e-9145-24fa79e9a2e5"
-					(reference "#PWR094")
+					(reference "#PWR093")
 					(unit 1)
 				)
 			)
@@ -3891,7 +3891,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 173.99 99.06 270)
+		(at 182.88 114.3 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3901,8 +3901,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d3943bf5-2f0b-41eb-94d0-bba06f9f2dc6")
-		(property "Reference" "#PWR0101"
-			(at 167.64 99.06 0)
+		(property "Reference" "#PWR0105"
+			(at 176.53 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3913,7 +3913,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 170.18 99.0599 90)
+			(at 179.07 114.2999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3924,7 +3924,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 173.99 99.06 0)
+			(at 182.88 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3935,7 +3935,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 173.99 99.06 0)
+			(at 182.88 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3946,7 +3946,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 173.99 99.06 0)
+			(at 182.88 114.3 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3962,7 +3962,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/66f86e13-f8fb-424e-9145-24fa79e9a2e5"
-					(reference "#PWR0101")
+					(reference "#PWR0105")
 					(unit 1)
 				)
 			)
@@ -3970,7 +3970,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 173.99 60.96 90)
+		(at 182.88 76.2 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3980,8 +3980,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "e019ec9f-f396-4723-ada6-b06a3ab56b99")
-		(property "Reference" "#PWR091"
-			(at 177.8 60.96 0)
+		(property "Reference" "#PWR090"
+			(at 186.69 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3992,7 +3992,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 170.18 60.9599 90)
+			(at 179.07 76.1999 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4003,7 +4003,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 173.99 60.96 0)
+			(at 182.88 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4014,7 +4014,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 173.99 60.96 0)
+			(at 182.88 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4025,7 +4025,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 173.99 60.96 0)
+			(at 182.88 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4041,7 +4041,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/66f86e13-f8fb-424e-9145-24fa79e9a2e5"
-					(reference "#PWR091")
+					(reference "#PWR090")
 					(unit 1)
 				)
 			)
@@ -4049,7 +4049,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 173.99 78.74 270)
+		(at 182.88 93.98 270)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4059,8 +4059,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fb3a4510-98a6-4205-92d1-eb8432449985")
-		(property "Reference" "#PWR096"
-			(at 167.64 78.74 0)
+		(property "Reference" "#PWR098"
+			(at 176.53 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4071,7 +4071,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 170.18 78.7399 90)
+			(at 179.07 93.9799 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4082,7 +4082,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 173.99 78.74 0)
+			(at 182.88 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4093,7 +4093,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 173.99 78.74 0)
+			(at 182.88 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4104,7 +4104,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 173.99 78.74 0)
+			(at 182.88 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4120,7 +4120,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/66f86e13-f8fb-424e-9145-24fa79e9a2e5"
-					(reference "#PWR096")
+					(reference "#PWR098")
 					(unit 1)
 				)
 			)
@@ -4128,7 +4128,7 @@
 	)
 	(symbol
 		(lib_id "power:+5V")
-		(at 173.99 76.2 90)
+		(at 182.88 91.44 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4138,8 +4138,8 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "fb91052e-b02a-43ae-8acc-6c8b1fab702a")
-		(property "Reference" "#PWR095"
-			(at 177.8 76.2 0)
+		(property "Reference" "#PWR097"
+			(at 186.69 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4150,7 +4150,7 @@
 			)
 		)
 		(property "Value" "+5V"
-			(at 170.18 76.1999 90)
+			(at 179.07 91.4399 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4161,7 +4161,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 173.99 76.2 0)
+			(at 182.88 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4172,7 +4172,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 173.99 76.2 0)
+			(at 182.88 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4183,7 +4183,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 173.99 76.2 0)
+			(at 182.88 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4199,7 +4199,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/66f86e13-f8fb-424e-9145-24fa79e9a2e5"
-					(reference "#PWR095")
+					(reference "#PWR097")
 					(unit 1)
 				)
 			)

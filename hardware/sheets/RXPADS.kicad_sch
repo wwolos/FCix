@@ -582,7 +582,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "33400aee-6d8d-4f3d-9e8f-a39be009ae9d")
-		(property "Reference" "#PWR067"
+		(property "Reference" "#PWR083"
 			(at 130.81 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -643,7 +643,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/937c89e5-1283-4459-b4e3-23f97aac3522"
-					(reference "#PWR067")
+					(reference "#PWR083")
 					(unit 1)
 				)
 			)
@@ -661,7 +661,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "67f90be9-f229-43fe-86f5-da4a0abf1c9f")
-		(property "Reference" "#PWR066"
+		(property "Reference" "#PWR082"
 			(at 120.65 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -722,7 +722,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/937c89e5-1283-4459-b4e3-23f97aac3522"
-					(reference "#PWR066")
+					(reference "#PWR082")
 					(unit 1)
 				)
 			)
@@ -740,7 +740,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "aec81f6a-8ad4-4f82-8433-39683bc720bb")
-		(property "Reference" "J1"
+		(property "Reference" "J4"
 			(at 133.35 88.8999 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -762,7 +762,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:QFN-20-1EP_5x5mm_P0.65mm_EP3.35x3.35mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
 			(at 132.08 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -810,7 +810,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/937c89e5-1283-4459-b4e3-23f97aac3522"
-					(reference "J1")
+					(reference "J4")
 					(unit 1)
 				)
 			)

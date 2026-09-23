@@ -2239,145 +2239,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+3V3"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "+3V3"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+3V3\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+3V3_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+3V3_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -2748,16 +2609,6 @@
 	)
 	(wire
 		(pts
-			(xy 0.0762 0.0762) (xy 12.7762 0.0762)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "19a0deff-faa4-4a72-9e55-3eb242448237")
-	)
-	(wire
-		(pts
 			(xy 184.15 58.42) (xy 190.5 58.42)
 		)
 		(stroke
@@ -2975,16 +2826,6 @@
 			(type default)
 		)
 		(uuid "96ce1afd-7d19-4ee6-9716-90628b2030f9")
-	)
-	(wire
-		(pts
-			(xy 0.0762 2.6162) (xy 12.7762 2.6162)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "984dec19-96aa-4339-814f-da39b1a55279")
 	)
 	(wire
 		(pts
@@ -3268,6 +3109,30 @@
 	)
 	(global_label "3V3_MCU"
 		(shape input)
+		(at 163.83 87.63 270)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "14534570-cf52-4710-9559-94f6c824b4ba")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 163.83 99.1423 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+	)
+	(global_label "3V3_MCU"
+		(shape input)
 		(at 248.92 81.28 90)
 		(fields_autoplaced yes)
 		(effects
@@ -3340,6 +3205,30 @@
 	)
 	(global_label "3V3_MCU"
 		(shape input)
+		(at 198.12 76.2 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "afb0c9ef-cb46-43a3-bd47-33c568e15eb1")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 198.12 64.6877 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "3V3_MCU"
+		(shape input)
 		(at 257.81 81.28 90)
 		(fields_autoplaced yes)
 		(effects
@@ -3351,6 +3240,30 @@
 		(uuid "e194db9f-fc05-4147-85a9-a359f8a34ad3")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
 			(at 257.81 69.7677 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+	)
+	(global_label "3V3_MCU"
+		(shape input)
+		(at 170.18 50.8 90)
+		(fields_autoplaced yes)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "e1cba5b6-0cbc-4e3e-ab6c-8bdbd6b82233")
+		(property "Intersheetrefs" "${INTERSHEET_REFS}"
+			(at 170.18 39.2877 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4094,7 +4007,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1947aab3-6a8e-4546-84f5-2eb62a305c74")
-		(property "Reference" "C8"
+		(property "Reference" "C9"
 			(at 82.804 125.222 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4156,7 +4069,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/5e36c78b-5969-48f2-992b-8f6ba527b119"
-					(reference "C8")
+					(reference "C9")
 					(unit 1)
 				)
 			)
@@ -4174,7 +4087,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "22a17dfe-d722-4da8-bf21-597f74af5851")
-		(property "Reference" "#PWR016"
+		(property "Reference" "#PWR05"
 			(at 175.26 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -4234,7 +4147,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/5e36c78b-5969-48f2-992b-8f6ba527b119"
-					(reference "#PWR016")
+					(reference "#PWR05")
 					(unit 1)
 				)
 			)
@@ -4409,7 +4322,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "31e74fb1-8187-4181-bce6-a57c8fa4d5d9")
-		(property "Reference" "C7"
+		(property "Reference" "C8"
 			(at 67.056 125.222 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4471,85 +4384,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/5e36c78b-5969-48f2-992b-8f6ba527b119"
-					(reference "C7")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 170.18 50.8 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "343b6264-ebc3-485b-a15c-de5ff78b5a77")
-		(property "Reference" "#PWR02"
-			(at 170.18 54.61 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 170.18 45.72 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 170.18 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 170.18 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 170.18 50.8 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d3e99e00-e61f-417f-85fb-0aa7ae270c14")
-		)
-		(instances
-			(project "fcix"
-				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/5e36c78b-5969-48f2-992b-8f6ba527b119"
-					(reference "#PWR02")
+					(reference "C8")
 					(unit 1)
 				)
 			)
@@ -4566,7 +4401,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "38a82a53-af55-4074-bebb-30a59f8b1414")
-		(property "Reference" "C11"
+		(property "Reference" "C10"
 			(at 173.736 128.016 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4588,7 +4423,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 181.3052 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -4630,7 +4465,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/5e36c78b-5969-48f2-992b-8f6ba527b119"
-					(reference "C11")
+					(reference "C10")
 					(unit 1)
 				)
 			)
@@ -4648,7 +4483,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "3f73e085-a5d3-4c0a-a27b-16e74203a55a")
-		(property "Reference" "C10"
+		(property "Reference" "C11"
 			(at 195.58 128.2699 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4670,7 +4505,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 192.7352 133.35 0)
 			(hide yes)
 			(show_name no)
@@ -4712,7 +4547,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/5e36c78b-5969-48f2-992b-8f6ba527b119"
-					(reference "C10")
+					(reference "C11")
 					(unit 1)
 				)
 			)
@@ -4730,7 +4565,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "47012c53-82e5-4a4e-9528-17635e861731")
-		(property "Reference" "C9"
+		(property "Reference" "C7"
 			(at 209.55 86.3599 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4752,7 +4587,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 206.7052 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -4794,85 +4629,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/5e36c78b-5969-48f2-992b-8f6ba527b119"
-					(reference "C9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 163.83 87.63 180)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "487da071-988c-4884-ad1e-a635d3507889")
-		(property "Reference" "#PWR017"
-			(at 163.83 83.82 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 163.83 92.71 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 163.83 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 163.83 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 163.83 87.63 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "887fb0e5-cc9b-45d6-8e33-6dd5c2a532f9")
-		)
-		(instances
-			(project "fcix"
-				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/5e36c78b-5969-48f2-992b-8f6ba527b119"
-					(reference "#PWR017")
+					(reference "C7")
 					(unit 1)
 				)
 			)
@@ -4890,7 +4647,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4eeb56e2-cc9e-4fc4-bb71-f71520bb47d7")
-		(property "Reference" "#PWR014"
+		(property "Reference" "#PWR07"
 			(at 205.74 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -4950,7 +4707,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/5e36c78b-5969-48f2-992b-8f6ba527b119"
-					(reference "#PWR014")
+					(reference "#PWR07")
 					(unit 1)
 				)
 			)
@@ -4968,7 +4725,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "4fcd280a-6ce3-441a-804c-213a6cd6061e")
-		(property "Reference" "R20"
+		(property "Reference" "R5"
 			(at 260.35 83.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4990,7 +4747,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 258.826 85.344 90)
 			(hide yes)
 			(show_name no)
@@ -5032,7 +4789,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/5e36c78b-5969-48f2-992b-8f6ba527b119"
-					(reference "R20")
+					(reference "R5")
 					(unit 1)
 				)
 			)
@@ -5050,7 +4807,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "67daa167-80fc-40f8-a84a-a5dcde187b91")
-		(property "Reference" "#PWR018"
+		(property "Reference" "#PWR09"
 			(at 180.34 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -5110,85 +4867,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/5e36c78b-5969-48f2-992b-8f6ba527b119"
-					(reference "#PWR018")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 198.12 76.2 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "6a5b8ff9-1f16-4610-bd5c-726204322021")
-		(property "Reference" "#PWR013"
-			(at 198.12 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 198.12 71.12 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 198.12 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 198.12 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 198.12 76.2 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f089f114-6020-4b86-aa63-762d53c0e698")
-		)
-		(instances
-			(project "fcix"
-				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/5e36c78b-5969-48f2-992b-8f6ba527b119"
-					(reference "#PWR013")
+					(reference "#PWR09")
 					(unit 1)
 				)
 			)
@@ -5285,7 +4964,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "7c8d3e0a-0ac5-423f-b93b-2358cf7249b3")
-		(property "Reference" "R21"
+		(property "Reference" "R6"
 			(at 269.24 83.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5307,7 +4986,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 267.716 85.344 90)
 			(hide yes)
 			(show_name no)
@@ -5349,7 +5028,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/5e36c78b-5969-48f2-992b-8f6ba527b119"
-					(reference "R21")
+					(reference "R6")
 					(unit 1)
 				)
 			)
@@ -5483,7 +5162,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9903a29f-01b0-4b01-908b-5c3301683886")
-		(property "Reference" "R17"
+		(property "Reference" "R1"
 			(at 200.66 78.7399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5505,7 +5184,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 199.136 80.264 90)
 			(hide yes)
 			(show_name no)
@@ -5547,7 +5226,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/5e36c78b-5969-48f2-992b-8f6ba527b119"
-					(reference "R17")
+					(reference "R1")
 					(unit 1)
 				)
 			)
@@ -5565,7 +5244,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9a7d8ffb-3d80-459c-ae4b-755c21406136")
-		(property "Reference" "R19"
+		(property "Reference" "R4"
 			(at 251.46 83.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5587,7 +5266,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 249.936 85.344 90)
 			(hide yes)
 			(show_name no)
@@ -5629,7 +5308,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/5e36c78b-5969-48f2-992b-8f6ba527b119"
-					(reference "R19")
+					(reference "R4")
 					(unit 1)
 				)
 			)
@@ -5747,7 +5426,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 176.276 81.534 90)
 			(hide yes)
 			(show_name no)
@@ -6316,7 +5995,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c1676c02-7c74-4d50-83b9-15f9071bd957")
-		(property "Reference" "#PWR015"
+		(property "Reference" "#PWR010"
 			(at 191.77 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -6376,7 +6055,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/5e36c78b-5969-48f2-992b-8f6ba527b119"
-					(reference "#PWR015")
+					(reference "#PWR010")
 					(unit 1)
 				)
 			)
@@ -6394,7 +6073,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d3f9adc0-cb74-4623-bb93-74a50dddd9b0")
-		(property "Reference" "R18"
+		(property "Reference" "R3"
 			(at 242.57 83.8199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6416,7 +6095,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 241.046 85.344 90)
 			(hide yes)
 			(show_name no)
@@ -6458,7 +6137,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/5e36c78b-5969-48f2-992b-8f6ba527b119"
-					(reference "R18")
+					(reference "R3")
 					(unit 1)
 				)
 			)
@@ -6476,7 +6155,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "d6da1e0c-6de9-4c8b-a2ee-cfc9486edf73")
-		(property "Reference" "#PWR010"
+		(property "Reference" "#PWR011"
 			(at 106.68 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -6536,7 +6215,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/5e36c78b-5969-48f2-992b-8f6ba527b119"
-					(reference "#PWR010")
+					(reference "#PWR011")
 					(unit 1)
 				)
 			)
@@ -6633,7 +6312,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f220d621-3c21-4618-a195-c0304ea8779c")
-		(property "Reference" "#PWR012"
+		(property "Reference" "#PWR08"
 			(at 74.93 139.7 0)
 			(hide yes)
 			(show_name no)
@@ -6694,7 +6373,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/5e36c78b-5969-48f2-992b-8f6ba527b119"
-					(reference "#PWR012")
+					(reference "#PWR08")
 					(unit 1)
 				)
 			)
@@ -6712,7 +6391,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f4bec65f-109d-4319-b5e2-3f570980523f")
-		(property "Reference" "R1"
+		(property "Reference" "R7"
 			(at 194.31 119.3799 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6776,7 +6455,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/5e36c78b-5969-48f2-992b-8f6ba527b119"
-					(reference "R1")
+					(reference "R7")
 					(unit 1)
 				)
 			)

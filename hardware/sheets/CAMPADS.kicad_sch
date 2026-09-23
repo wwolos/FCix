@@ -710,7 +710,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1672c48a-e124-4902-ae52-882db513cc3a")
-		(property "Reference" "#PWR077"
+		(property "Reference" "#PWR085"
 			(at 149.86 92.71 0)
 			(hide yes)
 			(show_name no)
@@ -771,7 +771,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/609c3e36-e5a1-433c-925d-5139b8ec92b3"
-					(reference "#PWR077")
+					(reference "#PWR085")
 					(unit 1)
 				)
 			)
@@ -789,7 +789,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "c4a95791-7460-4ab6-a1d7-e298317370f0")
-		(property "Reference" "J2"
+		(property "Reference" "J5"
 			(at 152.4 92.7099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -811,7 +811,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:QFN-20-1EP_5x5mm_P0.65mm_EP3.35x3.35mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
 			(at 151.13 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -859,7 +859,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/609c3e36-e5a1-433c-925d-5139b8ec92b3"
-					(reference "J2")
+					(reference "J5")
 					(unit 1)
 				)
 			)
@@ -877,7 +877,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "cef33805-29d5-4213-ab67-1507775591a4")
-		(property "Reference" "#PWR076"
+		(property "Reference" "#PWR084"
 			(at 139.7 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -938,7 +938,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/609c3e36-e5a1-433c-925d-5139b8ec92b3"
-					(reference "#PWR076")
+					(reference "#PWR084")
 					(unit 1)
 				)
 			)
@@ -956,7 +956,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "dfd77e30-e6d3-4b7c-949b-a4310414cb28")
-		(property "Reference" "#PWR079"
+		(property "Reference" "#PWR086"
 			(at 149.86 95.25 0)
 			(hide yes)
 			(show_name no)
@@ -1017,7 +1017,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/609c3e36-e5a1-433c-925d-5139b8ec92b3"
-					(reference "#PWR079")
+					(reference "#PWR086")
 					(unit 1)
 				)
 			)

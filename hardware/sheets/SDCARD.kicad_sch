@@ -932,7 +932,7 @@
 		)
 		(uuid "9e503a70-a9c4-4db4-a818-c89cbbe3452d")
 	)
-	(label "SDI"
+	(label "CMD"
 		(at 147.32 91.44 180)
 		(effects
 			(font
@@ -942,7 +942,7 @@
 		)
 		(uuid "51181ffd-5415-4937-8d0a-6ba1e7c19723")
 	)
-	(label "SDI"
+	(label "CMD"
 		(at 175.26 88.9 0)
 		(effects
 			(font
@@ -952,7 +952,7 @@
 		)
 		(uuid "913380fd-5f1d-4b6f-8105-d3535851fad8")
 	)
-	(label "SCLK"
+	(label "CLX"
 		(at 175.26 93.98 0)
 		(effects
 			(font
@@ -962,7 +962,7 @@
 		)
 		(uuid "ac6e6fd4-f6ba-4a4d-a0c4-189180657aab")
 	)
-	(label "SCLK"
+	(label "CLX"
 		(at 147.32 101.6 180)
 		(effects
 			(font
@@ -996,7 +996,7 @@
 			)
 		)
 	)
-	(global_label "3V3_IMU"
+	(global_label "3V3_MCU"
 		(shape input)
 		(at 100.33 88.9 90)
 		(fields_autoplaced yes)
@@ -1008,7 +1008,7 @@
 		)
 		(uuid "e63657f4-7c7d-463e-b872-7f8fe70423e5")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 100.33 78.0529 90)
+			(at 100.33 77.3877 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1133,7 +1133,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "15a6ede4-634b-491e-8bf3-277612c06ba7")
-		(property "Reference" "C28"
+		(property "Reference" "C38"
 			(at 104.14 91.4399 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1155,7 +1155,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "ee2kc:TF-SMD_TF-PUSH"
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric_Pad1.08x0.95mm_HandSolder"
 			(at 101.2952 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -1197,7 +1197,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/37af6a10-90ed-4eca-8527-5990da909d27"
-					(reference "C28")
+					(reference "C38")
 					(unit 1)
 				)
 			)
@@ -1215,7 +1215,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "16ba4731-dc4a-4cbb-af28-d9f38f0e4e94")
-		(property "Reference" "R16"
+		(property "Reference" "R15"
 			(at 137.16 95.25 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1235,7 +1235,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 137.414 100.584 90)
 			(hide yes)
 			(show_name no)
@@ -1277,7 +1277,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/37af6a10-90ed-4eca-8527-5990da909d27"
-					(reference "R16")
+					(reference "R15")
 					(unit 1)
 				)
 			)
@@ -1295,7 +1295,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "17aefb13-3eab-47c9-a335-b9a69b251314")
-		(property "Reference" "#PWR048"
+		(property "Reference" "#PWR068"
 			(at 195.58 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -1355,7 +1355,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/37af6a10-90ed-4eca-8527-5990da909d27"
-					(reference "#PWR048")
+					(reference "#PWR068")
 					(unit 1)
 				)
 			)
@@ -1521,7 +1521,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "435dd878-c067-4d8b-8710-386f236b6e19")
-		(property "Reference" "R3"
+		(property "Reference" "R14"
 			(at 137.16 85.09 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1541,7 +1541,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric_Pad0.98x0.95mm_HandSolder"
 			(at 137.414 90.424 90)
 			(hide yes)
 			(show_name no)
@@ -1583,7 +1583,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/37af6a10-90ed-4eca-8527-5990da909d27"
-					(reference "R3")
+					(reference "R14")
 					(unit 1)
 				)
 			)
@@ -1601,7 +1601,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "6124ea26-7adc-4369-a5fe-56f3eddad5b5")
-		(property "Reference" "#PWR046"
+		(property "Reference" "#PWR064"
 			(at 195.58 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -1661,7 +1661,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/37af6a10-90ed-4eca-8527-5990da909d27"
-					(reference "#PWR046")
+					(reference "#PWR064")
 					(unit 1)
 				)
 			)
@@ -1679,7 +1679,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "644bfea9-f88c-49be-9a38-2806c71f317f")
-		(property "Reference" "#PWR020"
+		(property "Reference" "#PWR065"
 			(at 200.66 72.39 0)
 			(hide yes)
 			(show_name no)
@@ -1739,7 +1739,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/37af6a10-90ed-4eca-8527-5990da909d27"
-					(reference "#PWR020")
+					(reference "#PWR065")
 					(unit 1)
 				)
 			)
@@ -1757,7 +1757,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a6733094-204a-4e97-9ebb-1ff25f6cb1b4")
-		(property "Reference" "#PWR052"
+		(property "Reference" "#PWR066"
 			(at 100.33 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -1817,7 +1817,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/37af6a10-90ed-4eca-8527-5990da909d27"
-					(reference "#PWR052")
+					(reference "#PWR066")
 					(unit 1)
 				)
 			)
@@ -1835,7 +1835,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "b09fd39d-c8eb-49be-bbdd-92e98b89ee69")
-		(property "Reference" "#PWR049"
+		(property "Reference" "#PWR067"
 			(at 173.99 96.52 0)
 			(hide yes)
 			(show_name no)
@@ -1896,7 +1896,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/37af6a10-90ed-4eca-8527-5990da909d27"
-					(reference "#PWR049")
+					(reference "#PWR067")
 					(unit 1)
 				)
 			)
@@ -1914,7 +1914,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f2040ee8-69b8-4122-aba6-fef2f7191158")
-		(property "Reference" "#PWR047"
+		(property "Reference" "#PWR069"
 			(at 200.66 115.57 0)
 			(hide yes)
 			(show_name no)
@@ -1974,7 +1974,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/37af6a10-90ed-4eca-8527-5990da909d27"
-					(reference "#PWR047")
+					(reference "#PWR069")
 					(unit 1)
 				)
 			)

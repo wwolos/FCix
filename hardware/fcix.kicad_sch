@@ -217,6 +217,16 @@
 	)
 	(wire
 		(pts
+			(xy 134.62 48.26) (xy 144.78 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "15632266-29f0-4c0a-afb1-5932b982b437")
+	)
+	(wire
+		(pts
 			(xy 60.96 52.07) (xy 73.66 52.07)
 		)
 		(stroke
@@ -264,6 +274,16 @@
 			(type default)
 		)
 		(uuid "27022654-04d8-441e-9e28-7f6b356f2ac8")
+	)
+	(wire
+		(pts
+			(xy 134.62 43.18) (xy 144.78 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2e7aa2d1-ac3e-4438-81e2-9e19350aecc1")
 	)
 	(wire
 		(pts
@@ -377,6 +397,16 @@
 	)
 	(wire
 		(pts
+			(xy 134.62 45.72) (xy 144.78 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "64f7d208-c084-422b-8e3c-6c2c807209c9")
+	)
+	(wire
+		(pts
 			(xy 134.62 132.08) (xy 144.78 132.08)
 		)
 		(stroke
@@ -464,6 +494,16 @@
 			(type default)
 		)
 		(uuid "99a67c78-7be6-48d9-a069-57fd6473d0a5")
+	)
+	(wire
+		(pts
+			(xy 134.62 50.8) (xy 144.78 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "99d50900-33ac-4729-a126-671d67ec44c1")
 	)
 	(wire
 		(pts
@@ -677,7 +717,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "25488af9-10ce-41fe-beea-19ebcc68b5cc")
-		(property "Reference" "#PWR050"
+		(property "Reference" "#PWR01"
 			(at 130.81 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -738,7 +778,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2"
-					(reference "#PWR050")
+					(reference "#PWR01")
 					(unit 1)
 				)
 			)
@@ -856,7 +896,7 @@
 			(color 0 0 0 0)
 		)
 		(uuid "37af6a10-90ed-4eca-8527-5990da909d27")
-		(property "Sheetname" "SD CARD"
+		(property "Sheetname" "FLASH"
 			(at 144.78 125.0184 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -867,7 +907,7 @@
 				(justify left bottom)
 			)
 		)
-		(property "Sheetfile" "sheets/SDCARD.kicad_sch"
+		(property "Sheetfile" "sheets/FLASH.kicad_sch"
 			(at 144.78 136.4746 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2211,7 +2251,93 @@
 		)
 	)
 	(sheet
-		(at 231.14 111.76)
+		(at 144.78 41.91)
+		(size 12.7 10.414)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c0eb1c35-bbeb-4178-b9e3-c8c3fe8c4adb")
+		(property "Sheetname" "DEBUG"
+			(at 144.78 41.1984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "sheets/DEBUG.kicad_sch"
+			(at 144.78 52.9086 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LED0" output
+			(at 144.78 43.18 180)
+			(uuid "4550b984-7ff1-44f0-9bc2-84f15b7f641b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LED1" output
+			(at 144.78 45.72 180)
+			(uuid "a2e23eb9-bdc8-4690-b0aa-6b67c0947544")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SWCL" output
+			(at 144.78 48.26 180)
+			(uuid "1511d23b-29d8-452f-ad45-f5369026d51d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SWDI" output
+			(at 144.78 50.8 180)
+			(uuid "4a636ee3-96d1-43ae-8f55-365ced6bb7d4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "fcix"
+				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2"
+					(page "19")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 81.28 157.734)
 		(size 39.37 27.94)
 		(exclude_from_sim no)
 		(in_bom yes)
@@ -2227,7 +2353,7 @@
 		)
 		(uuid "f930250d-0386-4459-b722-79583901fad6")
 		(property "Sheetname" "POWER"
-			(at 231.14 111.0484 0)
+			(at 81.28 157.0224 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2238,7 +2364,7 @@
 			)
 		)
 		(property "Sheetfile" "sheets/POWER.kicad_sch"
-			(at 231.14 140.2846 0)
+			(at 81.28 186.2586 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects

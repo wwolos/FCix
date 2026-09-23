@@ -814,7 +814,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0fc7eb83-0330-48ea-bea4-4225409a538d")
-		(property "Reference" "#PWR063"
+		(property "Reference" "#PWR079"
 			(at 138.43 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -875,7 +875,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/43d38e59-9e30-47df-a96a-7f261d0f60b6"
-					(reference "#PWR063")
+					(reference "#PWR079")
 					(unit 1)
 				)
 			)
@@ -893,7 +893,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1184f223-3ccb-4955-bba7-f3b71bf3fd6c")
-		(property "Reference" "#PWR044"
+		(property "Reference" "#PWR080"
 			(at 148.59 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -954,7 +954,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/43d38e59-9e30-47df-a96a-7f261d0f60b6"
-					(reference "#PWR044")
+					(reference "#PWR080")
 					(unit 1)
 				)
 			)
@@ -972,7 +972,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1f7d3ab3-b7d4-4c1e-bb03-f290fcba5071")
-		(property "Reference" "#PWR065"
+		(property "Reference" "#PWR081"
 			(at 148.59 80.01 0)
 			(hide yes)
 			(show_name no)
@@ -1033,7 +1033,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/43d38e59-9e30-47df-a96a-7f261d0f60b6"
-					(reference "#PWR065")
+					(reference "#PWR081")
 					(unit 1)
 				)
 			)
@@ -1051,7 +1051,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "caadf847-fa68-4f0a-ad52-3721cf3274d4")
-		(property "Reference" "J6"
+		(property "Reference" "J3"
 			(at 151.13 80.0099 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1073,7 +1073,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:QFN-20-1EP_5x5mm_P0.65mm_EP3.35x3.35mm"
+		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
 			(at 149.86 82.55 0)
 			(hide yes)
 			(show_name no)
@@ -1127,7 +1127,7 @@
 		(instances
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/43d38e59-9e30-47df-a96a-7f261d0f60b6"
-					(reference "J6")
+					(reference "J3")
 					(unit 1)
 				)
 			)
