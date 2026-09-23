@@ -1214,7 +1214,7 @@
 		)
 		(uuid "5a3e270e-c6e5-47d6-ac5c-12ad8127b40c")
 	)
-	(hierarchical_label "INT"
+	(hierarchical_label "EXTI"
 		(shape input)
 		(at 132.08 102.87 180)
 		(effects

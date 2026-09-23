@@ -2056,7 +2056,7 @@
 			)
 		)
 	)
-	(hierarchical_label "SPI2_MOSI"
+	(hierarchical_label "SDIN"
 		(shape input)
 		(at 129.54 92.71 180)
 		(effects
@@ -2067,7 +2067,7 @@
 		)
 		(uuid "217d4556-3917-4a1b-8b95-073d8a8f16de")
 	)
-	(hierarchical_label "SPI2_MISO"
+	(hierarchical_label "SDOUT"
 		(shape input)
 		(at 129.54 97.79 180)
 		(effects
@@ -2078,7 +2078,7 @@
 		)
 		(uuid "b977f90d-786d-4dea-afbb-a6d4006c04d9")
 	)
-	(hierarchical_label "SPI2_NSS"
+	(hierarchical_label "CS"
 		(shape input)
 		(at 129.54 90.17 180)
 		(effects
@@ -2089,7 +2089,7 @@
 		)
 		(uuid "dba449d3-a891-49fc-bdb9-68a446288869")
 	)
-	(hierarchical_label "SPI2_SCK"
+	(hierarchical_label "SCLK"
 		(shape input)
 		(at 129.54 95.25 180)
 		(effects

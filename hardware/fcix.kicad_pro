@@ -674,7 +674,7 @@
         "uuid": "584fa17a-781f-4de0-a939-e51d3eb4dfd2"
       }
     ],
-    "used_designators": "R8-9,C15-16,C33-37,#PWR57-60",
+    "used_designators": "SW1,U9-12,R3,R8-21,Card1,C15-16,C27-28,C33-43,#PWR13,#PWR20,#PWR46-50,#PWR52,#PWR57-76,#PWR78-86,J4-8",
     "variants": []
   },
   "sheets": [
@@ -717,6 +717,14 @@
     [
       "c6b22d83-efcf-47a8-8f5c-3d1842651404",
       "MCU and peripherals LDO"
+    ],
+    [
+      "39745b69-57de-45b8-a487-15227ee4936b",
+      "Connectors and TVS"
+    ],
+    [
+      "37af6a10-90ed-4eca-8527-5990da909d27",
+      "SD CARD"
     ]
   ],
   "text_variables": {},
