@@ -1172,16 +1172,6 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 74.93) (xy 223.52 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "007897b6-98d9-44ac-8828-52403a7bda79")
-	)
-	(wire
-		(pts
 			(xy 133.35 101.6) (xy 133.35 111.76)
 		)
 		(stroke
@@ -1229,16 +1219,6 @@
 			(type default)
 		)
 		(uuid "2377f815-ff23-4808-ba16-23fbf9d3b3ed")
-	)
-	(wire
-		(pts
-			(xy 215.9 92.71) (xy 215.9 74.93)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "29059194-479a-42ac-a913-b7ae0c60e722")
 	)
 	(wire
 		(pts
@@ -1776,85 +1756,6 @@
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/f930250d-0386-4459-b722-79583901fad6"
 					(reference "#PWR022")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 238.76 74.93 270)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "5fde0b7f-7a57-4b3e-a226-783b7fa24308")
-		(property "Reference" "#PWR018"
-			(at 234.95 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 242.57 74.9299 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" ""
-			(at 238.76 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 238.76 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 238.76 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "8ca276cf-4d61-4c42-ad74-9a766a6227a9")
-		)
-		(instances
-			(project "fcix"
-				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/f930250d-0386-4459-b722-79583901fad6"
-					(reference "#PWR018")
 					(unit 1)
 				)
 			)
@@ -2897,72 +2798,6 @@
 			(project "fcix"
 				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/f930250d-0386-4459-b722-79583901fad6"
 					(page "5")
-				)
-			)
-		)
-	)
-	(sheet
-		(at 223.52 69.85)
-		(size 15.24 10.16)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(stroke
-			(width 0.1524)
-			(type solid)
-		)
-		(fill
-			(color 0 0 0 0)
-		)
-		(uuid "fbd845cb-ea30-4dce-8575-d4f774d7079c")
-		(property "Sheetname" "3V3 LDO"
-			(at 223.52 69.1384 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left bottom)
-			)
-		)
-		(property "Sheetfile" "power/3V3LDO.kicad_sch"
-			(at 223.52 80.5946 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(pin "3V3" output
-			(at 238.76 74.93 0)
-			(uuid "100b74c1-04ba-4b12-9a04-5433615e16f8")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "VIN" input
-			(at 223.52 74.93 180)
-			(uuid "408b96d4-1276-46e2-b54c-46fb86f47194")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(instances
-			(project "fcix"
-				(path "/584fa17a-781f-4de0-a939-e51d3eb4dfd2/f930250d-0386-4459-b722-79583901fad6"
-					(page "8")
 				)
 			)
 		)

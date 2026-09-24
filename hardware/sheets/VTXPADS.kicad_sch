@@ -1073,7 +1073,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "TestPoint:TestPoint_Pad_1.0x1.0mm"
+		(property "Footprint" "ee2kc:FCPADS6"
 			(at 149.86 82.55 0)
 			(hide yes)
 			(show_name no)
