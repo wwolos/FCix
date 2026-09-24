@@ -1377,7 +1377,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
+		(property "Footprint" "ee2kc:JP"
 			(at 132.08 110.49 0)
 			(hide yes)
 			(show_name no)

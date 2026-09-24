@@ -617,7 +617,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Jumper:SolderJumper_2_Bridged"
+		(symbol "Jumper:SolderJumper_2_Open"
 			(pin_numbers
 				(hide yes)
 			)
@@ -640,7 +640,7 @@
 					)
 				)
 			)
-			(property "Value" "SolderJumper_2_Bridged"
+			(property "Value" "SolderJumper_2_Open"
 				(at 0 -2.54 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -662,7 +662,7 @@
 				)
 			)
 			(property "Datasheet" ""
-				(at 0 -6.35 0)
+				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -672,7 +672,7 @@
 					)
 				)
 			)
-			(property "Description" "Solder Jumper, 2-pole, closed/bridged"
+			(property "Description" "Solder Jumper, 2-pole, open"
 				(at 0 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -694,7 +694,7 @@
 					)
 				)
 			)
-			(property "ki_fp_filters" "SolderJumper*Bridged*"
+			(property "ki_fp_filters" "SolderJumper*Open*"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -705,18 +705,7 @@
 					)
 				)
 			)
-			(symbol "SolderJumper_2_Bridged_0_1"
-				(rectangle
-					(start -0.508 0.508)
-					(end 0.508 -0.508)
-					(stroke
-						(width 0.1524)
-						(type default)
-					)
-					(fill
-						(type outline)
-					)
-				)
+			(symbol "SolderJumper_2_Open_0_1"
 				(polyline
 					(pts
 						(xy -0.254 1.016) (xy -0.254 -1.016)
@@ -766,7 +755,7 @@
 					)
 				)
 			)
-			(symbol "SolderJumper_2_Bridged_1_1"
+			(symbol "SolderJumper_2_Open_1_1"
 				(pin passive line
 					(at -5.08 0 0)
 					(length 3.81)
@@ -1242,7 +1231,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Jumper:SolderJumper_2_Bridged")
+		(lib_id "Jumper:SolderJumper_2_Open")
 		(at 148.59 83.82 0)
 		(unit 1)
 		(body_style 1)
@@ -1252,7 +1241,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "28b79594-1e95-4fcd-b187-ec13dd916f22")
+		(uuid "a38e7134-bb51-4098-a2ef-52836a9b81ad")
 		(property "Reference" "JP2"
 			(at 148.59 77.47 0)
 			(show_name no)
@@ -1263,7 +1252,7 @@
 				)
 			)
 		)
-		(property "Value" "SolderJumper_2_Bridged"
+		(property "Value" "SolderJumper_2_Open"
 			(at 148.59 80.01 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1273,7 +1262,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Bridged_RoundedPad1.0x1.5mm"
+		(property "Footprint" "ee2kc:JP"
 			(at 148.59 83.82 0)
 			(hide yes)
 			(show_name no)
@@ -1285,7 +1274,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 148.59 90.17 0)
+			(at 148.59 91.44 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1295,7 +1284,7 @@
 				)
 			)
 		)
-		(property "Description" "Solder Jumper, 2-pole, closed/bridged"
+		(property "Description" "Solder Jumper, 2-pole, open"
 			(at 148.59 88.9 0)
 			(hide yes)
 			(show_name no)
@@ -1306,11 +1295,11 @@
 				)
 			)
 		)
-		(pin "1"
-			(uuid "078ee6c2-ab0b-4df9-a1c0-3eedec0ef486")
-		)
 		(pin "2"
-			(uuid "78391caf-8f8d-4a22-8096-8383a7964bf0")
+			(uuid "5040e616-ea6c-4157-a4d2-fc10b395474b")
+		)
+		(pin "1"
+			(uuid "c6855017-ebb5-467d-a9ed-dddd687ae5ec")
 		)
 		(instances
 			(project "fcix"

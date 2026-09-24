@@ -161,7 +161,7 @@
         "min_through_hole_diameter": 0.3,
         "min_track_width": 0.1,
         "min_via_annular_width": 0.1,
-        "min_via_diameter": 0.5,
+        "min_via_diameter": 0.3,
         "solder_mask_to_copper_clearance": 0.0,
         "use_height_for_length_calcs": true
       },
@@ -250,6 +250,18 @@
         {
           "diameter": 0.0,
           "drill": 0.0
+        },
+        {
+          "diameter": 0.45,
+          "drill": 0.3
+        },
+        {
+          "diameter": 0.65,
+          "drill": 0.5
+        },
+        {
+          "diameter": 0.85,
+          "drill": 0.7
         }
       ],
       "zones_allow_external_fillets": false
@@ -695,7 +707,7 @@
         "uuid": "584fa17a-781f-4de0-a939-e51d3eb4dfd2"
       }
     ],
-    "used_designators": "L1-2,CN1,#FLG1-9,SW1,U1-12,JP1-2,R1-21,D1-4,Card1,C1-43,Y1-2,#PWR1-109,J1-14",
+    "used_designators": "L1-2,CN1,#FLG1-9,SW1,U1-12,JP1-3,R1-21,D1-4,Card1,C1-43,Y1-2,#PWR1-109,J1-14",
     "variants": []
   },
   "sheets": [
