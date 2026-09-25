@@ -1176,7 +1176,7 @@
 				)
 			)
 		)
-		(property "Footprint" "ee2kc:FCPADS4"
+		(property "Footprint" "Resistor_SMD:R_Array_Concave_2x0603"
 			(at 119.38 83.82 0)
 			(hide yes)
 			(show_name no)
