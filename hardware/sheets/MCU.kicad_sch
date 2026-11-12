@@ -4085,7 +4085,7 @@
 		(dnp no)
 		(polyline
 			(pts
-				(xy 52.07 30.48) (xy -39.37 30.48) (xy -39.37 154.305) (xy 52.07 154.305)
+				(xy 143.002 30.988) (xy 51.562 30.988) (xy 51.562 154.813) (xy 143.002 154.813)
 			)
 			(stroke
 				(width 0)
@@ -5223,7 +5223,7 @@
 		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(fields_autoplaced yes)
 		(uuid "61a83e06-67b4-47de-8682-58808bf3d217")
 		(property "Reference" "JP3"
