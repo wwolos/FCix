@@ -1666,7 +1666,7 @@
 				(justify right)
 			)
 		)
-		(pin "VBAT_ADC" input
+		(pin "VBAT" input
 			(at 134.62 55.88 0)
 			(uuid "63cb1d25-3bb6-4259-8cfd-dc919ffca572")
 			(effects
